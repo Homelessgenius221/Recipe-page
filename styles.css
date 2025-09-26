@@ -1,0 +1,186 @@
+@import url('https://fonts.googleapis.com/css2?family=Figtree:ital,wght@0,300..900;1,300..900&family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&family=Outfit:wght@100..900&family=Space+Mono:ital,wght@0,400;0,700;1,400;1,700&family=Young+Serif&display=swap');
+@media (max-width: 600px) {
+    
+    .instructions-description  {
+        width: 100%;
+        box-sizing: border-box;
+        transform: translateX(-14px);
+    }
+    
+    
+    
+}
+@media (prefers-reduced-motion: reduce){
+  * { animation: none !important; transition: none !important; }
+}
+ 
+:root {
+    --bg-primary: hsl(30, 54%, 90%);
+    --bg-secondary: hsl(30, 18%, 87%);
+    --bg-tertiary: hsl(0, 0%, 100%);
+    --bg-quaternary: hsl(330, 100%, 98%);
+    --text-primary: hsl(24, 5%, 18%);
+    --text-secondary: hsl(14, 45%, 36%);
+    --bb-primary: hsl(30, 18%, 87%);
+
+}
+a {
+    text-decoration: none;
+}
+.attribution {
+    font-size: 11px; text-align: center; 
+}
+.attribution a {
+    color: black; 
+}
+* {
+font-size: 16px;
+color: var(--text-primary);
+box-sizing: border-box;
+margin: 0;
+}
+html {
+    font-size: 100%;
+}
+body {
+    font-family: Outfit,"Young Serif", sans-serif;
+    background-color: var(--bg-primary);
+    display: flex;
+    min-height: 100vh;
+    align-items: center;
+    flex-direction: column;
+}
+.container {
+    width: 100%;
+    max-width: 600px;
+    margin: 40px auto;
+    padding: 0 16px;
+    border-radius: 14px;
+    background-color: var(--bg-tertiary);
+    display: flex;
+    align-items: center;
+    flex-direction: column;
+    gap:20px;
+    
+}
+.omelette-picture {
+    margin-top: 22px;
+    width: 100%;
+    max-width: 550px;
+    height: auto;
+    display: block;
+}
+.description-text {
+    margin-top: -8px;
+    margin-left: 24px;
+    font-size: 14px;
+    font-weight: 300;
+    font-family: Outfit;
+}
+.preparation-time {
+    padding-left: 22px;
+    margin-top: 12px;
+}
+.preparation-details {
+    width: 100%;
+    max-width: 550px;
+    max-height: 150px;
+    border-radius: 10px;
+    background-color:var(--bg-quaternary);
+    
+}
+.preparation-details * {
+    font-family: Outfit;
+}
+.bold-text {
+    font-weight:500 !important; 
+}
+.preparation-list {
+    font-weight: 300;
+    padding-top: 15px;
+}
+
+.prep-item {
+    margin-bottom: 10px;
+    padding-left: 15px;
+}
+.ingredients-description .ingredients-text { 
+    font-family: "Young Serif"; 
+    font-size: 24px;
+}
+.ingredients-description {
+      border-bottom: 1px solid var(--bb-primary);
+}
+.ingredients-description * {
+    align-self: flex-start;
+    font-family: Outfit;
+    max-width: 550px;
+    margin-left: 5px;
+    color: var(--text-secondary);
+}
+.ing-item {
+    margin-bottom: 12px;
+    padding-left: 16px;
+}
+.ingredients-list {
+    padding:12px;
+}
+.instructions-description .instruction-text {
+    font-family: "Young Serif";
+    font-weight:400;
+    font-size: 24px;
+    padding-left: 22px;
+    
+}
+.instructions-description * {
+    font-family: Outfit;
+    font-weight: 300;
+    color: var(--text-secondary);
+    padding-bottom: 8px;
+}
+.instructions-description {
+    border-bottom: 1px solid var(--bb-primary);
+    
+}
+.inst-item {
+    margin-bottom: 12px;
+    max-width: 548px;
+}
+.nutrition-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+.nutrition-description {
+    max-width: 552px;
+}
+.nutrition-description .nutrition-text {
+    font-size: 24px;
+    font-family: "Young Serif";
+}
+.nutrition-description * {
+    color: var(--text-secondary) ;
+    font-family: Outfit;
+    font-weight: 300;
+}
+.nutrition-subtext {
+    font-size: 14px;
+    margin-top: 14px;
+}
+.nutrition-body .nutr-item-text {
+    text-align: left;
+    padding-left: 28px;
+   
+}
+.nutrition-body .nutr-item-weight {
+    padding-right: 30px;
+    font-weight: 500;
+}
+.nutrition-body tr:nth-child(-n+3) th,
+.nutrition-body tr:nth-child(-n+3) td {
+    border-bottom: 1px solid var(--bb-primary);
+}
+.nutrition-table th, .nutrition-table td {
+    padding-top: 12px;
+    padding-bottom: 12px;
+    line-height: 1.4;
+}
